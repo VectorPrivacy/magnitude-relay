@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/guide-customization.png" alt="Customization Guide: Vector Relay Guide for Intermediate Users" width="820">
+</p>
+
 # Customization Guide: Rebrand, Build & Deploy
 
 **Level:** Intermediate &nbsp;·&nbsp; **Time:** an afternoon &nbsp;·&nbsp; **You should be comfortable with:** git, a terminal, editing files

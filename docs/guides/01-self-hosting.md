@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/guide-self-hosting.png" alt="Self-Hosting Guide: Vector Relay Guide for Beginners" width="820">
+</p>
+
 # Self-Hosting Guide: Deploy a Relay with Docker
 
 **Level:** Beginner &nbsp;·&nbsp; **Time:** about 45 minutes &nbsp;·&nbsp; **Coding:** none
