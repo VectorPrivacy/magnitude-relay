@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/banner-guides.png" alt="Vector Relay Guides" width="100%">
+</p>
+
 # Guides
 
 Step-by-step guides for running your own relay, your way. Start with the one that fits.
