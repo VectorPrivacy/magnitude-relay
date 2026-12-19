@@ -9,4 +9,8 @@ Step-by-step guides for running your own relay, your way. Start with the one tha
 
 Not sure which? If you're happy with the relay as it is and only want to choose its name, description and what it accepts, the Self-Hosting Guide is all you need: those are settings, not code.
 
-Questions, or something in a guide didn't work? [Open an issue](https://github.com/VectorPrivacy/magnitude-relay/issues).
+<p align="center">
+  <a href="https://chat.vectorapp.io"><img src="../assets/banner-help.png" alt="Need help? Join the Vector Community" width="100%"></a>
+</p>
+
+Questions, or something in a guide didn't work? [Open an issue](https://github.com/VectorPrivacy/magnitude-relay/issues) or join the [Vector Community](https://chat.vectorapp.io).
