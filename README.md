@@ -49,6 +49,8 @@ It's built around what Vector actually sends: gift-wrapped DMs, Concord Communit
 
 ## Quick start
 
+New to running a relay? The [guides](docs/guides/) walk you through it step by step: [self-hosting with Docker](docs/guides/01-self-hosting.md), or [customizing your own build](docs/guides/02-customization.md).
+
 You need [Rust](https://rustup.rs) 1.85 or newer. Linux is the production platform; macOS works for development.
 
 ```bash
